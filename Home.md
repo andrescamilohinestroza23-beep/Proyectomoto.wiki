@@ -1,6 +1,6 @@
-## Proyecto motos
+# Proyecto motos
 Este proyecto es una aplicacion que creara y gestionara 75 plazas en bogota.
-# Componentes Tecnicos
+## Componentes Tecnicos
 *Proyecto java
 *JEK26
 *Interfaz Swing
