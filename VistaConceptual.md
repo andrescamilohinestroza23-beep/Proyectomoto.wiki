@@ -1,3 +1,4 @@
 # Modelo de clases
-<img width="810" height="592" alt="image" src="https://github.com/user-attachments/assets/f92a4032-2b8a-4f3a-96f3-7511381b11d4" />
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/a49d6439-b0f3-4549-b134-03203a7ffa13" />
+
 
